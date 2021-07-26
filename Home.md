@@ -13,7 +13,7 @@ In FanStat, users will be able to:
 
 ## Wireframes:
 
-![](https://wireframe.cc/pro/edit/459810)
+![](https://wireframe.cc/pro/pp/e4af965c3459810)
 
 The NavLinks header will include information about the functionality of the data visualizer and links to my personal pages.
 
