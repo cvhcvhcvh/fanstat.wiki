@@ -13,7 +13,7 @@ In FanStat, users will be able to:
 
 ## Wireframes:
 
-![](https://wireframe.cc/pro/pp/e4af965c3459810)
+https://wireframe.cc/pro/pp/e4af965c3459810
 
 The NavLinks header will include information about the functionality of the data visualizer and links to my personal pages.
 
@@ -27,7 +27,9 @@ The middle will include the bubble chart of player stats.
 
 This project will be implemented with the following technologies:
 
-D3.js to render the data in a color-coded bubble map format Webpack and Babel to bundle and transpile the source JavaScript code npm to manage project dependencies NFL reference library for stats
+* D3.js to render the data in a color-coded bubble map format 
+* Webpack and Babel to bundle and transpile the source 
+* JavaScript code npm to manage project dependencies NFL reference library for stats
 
 ## Implementation Timeline:
 
