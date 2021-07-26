@@ -1,4 +1,4 @@
-## # Background:
+## Background:
 
 FanStat is a classic data visualizer that utilizes D3.js to create a functional yet inspiring backdrop for statistical analysis of fantasy football data. A player can be searched by name, position, or team. Once selected, certain key stats are displayed on the page in a bubble and colored format. Only stats that are deemed relevant for fantasy football will be displayed. Successful stats will be shown proportionally as well as color-coded. Red stats: poor; yellow stats: neutral; green stats: good.
 
