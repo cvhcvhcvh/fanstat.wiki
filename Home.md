@@ -17,11 +17,11 @@ https://wireframe.cc/pro/pp/e4af965c3459810
 
 The NavLinks header will include information about the functionality of the data visualizer and links to my personal pages.
 
-On the left will be a section of AFC teams and NFC teams that and be clicked to pull up a collection of teams that can be further sorted into players.
+* On the left will be a section of AFC teams and NFC teams that and be clicked to pull up a collection of teams that can be further sorted into players.
 
-On the right will be a search bar for players, as well as dropdown filters to select certain players by position.
+* On the right will be a search bar for players, as well as dropdown filters to select certain players by position.
 
-The middle will include the bubble chart of player stats.
+* The middle will include the bubble chart of player stats.
 
 ## Technologies and APIs:
 
