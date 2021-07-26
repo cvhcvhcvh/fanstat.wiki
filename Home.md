@@ -33,12 +33,12 @@ This project will be implemented with the following technologies:
 
 ## Implementation Timeline:
 
-### Monday: Setup project, including getting webpack up and running. Figure out how to reference NFL stats and get them to render on page.
+Monday: Setup project, including getting webpack up and running. Figure out how to reference NFL stats and get them to render on page.
 
-### Tuesday: Get search functionality implemented whereby players will be pulled from the library successfully. Once completed, successfully enhance search feature with use of dropdown tabs to search by position. Also, make sure searching players through team lineups is doable.
+Tuesday: Get search functionality implemented whereby players will be pulled from the library successfully. Once completed, successfully enhance search feature with use of dropdown tabs to search by position. Also, make sure searching players through team lineups is doable.
 
-### Wednesday: Once players are pulled successfully, localize all important stats that are deemed necessary for fantasy football standards. After a rubric is set, get those stats to utilize D3.js and render in a bubble format.
+Wednesday: Once players are pulled successfully, localize all important stats that are deemed necessary for fantasy football standards. After a rubric is set, get those stats to utilize D3.js and render in a bubble format.
 
-### Thursday: Finish graph layout, work on NavLinks.
+Thursday: Finish graph layout, work on NavLinks.
 
-### Friday: Deploy to GitHub pages. If time, rewrite this proposal as a production README.
+Friday: Deploy to GitHub pages. If time, rewrite this proposal as a production README.
